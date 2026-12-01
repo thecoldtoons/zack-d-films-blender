@@ -4,13 +4,50 @@
  "title": "01 - Do I Look Fat In This",
  "type": "A how-to (couples niche)",
  "voice": "am_fenrir",
- "speed": 0.94,
+ "speed": 0.84,
  "trim_silence": true,
  "whisper_model": "small.en",
  "lufs": -14,
- "duration_s": 36.0,
+ "duration_s": 29.2,
  "chunks": 20,
  "hook_text": "THERE IS NO\nRIGHT ANSWER",
- "shots": [[0, "hook"]],
+ "shots": [
+  [
+   0,
+   "hook"
+  ],
+  [
+   7,
+   "him"
+  ],
+  [
+   13,
+   "no"
+  ],
+  [
+   27,
+   "look"
+  ],
+  [
+   40,
+   "closet"
+  ],
+  [
+   54,
+   "couch"
+  ],
+  [
+   67,
+   "store"
+  ],
+  [
+   82,
+   "escape"
+  ],
+  [
+   95,
+   "cardio"
+  ]
+ ],
  "sfx": []
 }
