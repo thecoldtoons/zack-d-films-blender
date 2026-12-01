@@ -1,0 +1,116 @@
+[
+ {
+  "id": "BF",
+  "name": "Jake",
+  "x": -0.6,
+  "macro": {
+   "gender": 1.0,
+   "age": 0.42,
+   "weight": 0.55,
+   "muscle": 0.5,
+   "height": 0.55,
+   "caucasian": 0.7,
+   "african": 0.1,
+   "asian": 0.2
+  },
+  "clothes": [
+   [
+    "male_casualsuit01",
+    "male_casualsuit02"
+   ],
+   [
+    "shoes01"
+   ]
+  ],
+  "hair": [
+   "short04",
+   "short02",
+   "short01",
+   "short"
+  ],
+  "skin": [
+   "young_caucasian_male",
+   "young_lightskinned_male",
+   "caucasian_male",
+   "default"
+  ],
+  "eyebrows": [
+   "eyebrow001",
+   "eyebrow"
+  ],
+  "eyelashes": [
+   "eyelashes01",
+   "eyelashes"
+  ],
+  "eyes": [
+   "high-poly",
+   "eyes"
+  ],
+  "teeth": [
+   "teeth_base",
+   "teeth"
+  ],
+  "tongue": [
+   "tongue01",
+   "tongue"
+  ]
+ },
+ {
+  "id": "GF",
+  "name": "Mia",
+  "x": 0.6,
+  "macro": {
+   "gender": 0.0,
+   "age": 0.4,
+   "weight": 0.45,
+   "muscle": 0.4,
+   "height": 0.45,
+   "caucasian": 0.6,
+   "african": 0.1,
+   "asian": 0.3
+  },
+  "clothes": [
+   [
+    "female_elegantsuit01",
+    "female_casualsuit01"
+   ],
+   [
+    "shoes06",
+    "shoes03",
+    "shoes02"
+   ]
+  ],
+  "hair": [
+   "long01",
+   "ponytail01",
+   "bob02",
+   "bob01"
+  ],
+  "skin": [
+   "young_caucasian_female",
+   "young_lightskinned_female",
+   "caucasian_female",
+   "default"
+  ],
+  "eyebrows": [
+   "eyebrow001",
+   "eyebrow"
+  ],
+  "eyelashes": [
+   "eyelashes01",
+   "eyelashes"
+  ],
+  "eyes": [
+   "high-poly",
+   "eyes"
+  ],
+  "teeth": [
+   "teeth_base",
+   "teeth"
+  ],
+  "tongue": [
+   "tongue01",
+   "tongue"
+  ]
+ }
+]
